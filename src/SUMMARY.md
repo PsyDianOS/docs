@@ -9,7 +9,8 @@
 - [Business requirements](product/business-requirements.md)
 - [UX requirements](product/ux-requirements.md)
 - [Cost analysis](product/cost-analysis.md)
-- [Roadmap](product/roadmap.md)
+- [Phase 1 roadmap (OJT)](product/roadmap.md)
+- [Phase 2 roadmap](product/phase-2-roadmap.md)
 
 # Architecture
 

@@ -11,4 +11,4 @@
 - [ ] `mdbook build` runs without errors
 - [ ] New pages are listed in `src/SUMMARY.md`
 - [ ] Links between pages are relative (`../reference/protocol-api.md`)
-- [ ] Headings use sentence case
+- [ ] Headings on new pages use sentence case

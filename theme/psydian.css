@@ -34,3 +34,9 @@
   display: table;
   width: 100%;
 }
+
+/* Mermaid diagrams: centred, no code-block background. */
+pre.mermaid {
+  background: none;
+  text-align: center;
+}

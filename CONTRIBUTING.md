@@ -31,7 +31,7 @@ For a new page, add the Markdown file to the right section folder under `src/` a
 ## Style
 
 - Write plain, direct English. Short sentences, active voice, explain terms the first time you use them.
-- Use sentence case for headings: "High-level design", not "High-Level Design".
+- Use sentence case for headings in new pages: "High-level design", not "High-Level Design". Many older pages use Title Case; leave their headings as they are unless you are rewriting the page, so pull requests stay focused on content.
 - Use relative links between pages, such as `[protocol](../reference/protocol-api.md)`, so they work both on GitHub and on the site.
 - Put commands, file names and code in backticks, and longer code in fenced blocks with a language (` ```rust `).
 - When the code and a page disagree, the code is right: update the page in the same pull request as the code change if you can.

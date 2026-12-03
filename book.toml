@@ -16,6 +16,7 @@ site-url = "/docs/"
 git-repository-url = "https://github.com/PsyDianOS/docs"
 edit-url-template = "https://github.com/PsyDianOS/docs/edit/main/{path}"
 additional-css = ["theme/psydian.css"]
+additional-js = ["theme/mermaid-init.js"]
 no-section-label = false
 
 [output.html.fold]

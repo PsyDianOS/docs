@@ -1,5 +1,14 @@
 # GitHub Repository Structure
 
+> **Note:** this page is the original repository plan, written before the code existed. The documentation has since moved out of the code repository into its own repository, so the `Docs/` folder shown below no longer exists. The organisation is now laid out like this:
+>
+> | Repository | Contents |
+> |---|---|
+> | [PsyDianOS/PsyDian_OS](https://github.com/PsyDianOS/PsyDian_OS) | `kernel/`, `ai-bridge/`, `scripts/`, `website/`, `src/` (host launcher), `.github/`, README, CONTRIBUTING, SECURITY, licences |
+> | [PsyDianOS/docs](https://github.com/PsyDianOS/docs) | This book: `src/` with `product/`, `architecture/`, `reference/`, `engineering/` and `project/`, plus `book.toml` and `theme/` |
+>
+> For the current layout of the code itself, see the "Repository layout" section of the [PsyDian_OS README](https://github.com/PsyDianOS/PsyDian_OS#repository-layout).
+
 ## 1. Purpose
 
 The PsyDian repository should keep source code, documentation, tests, build configuration, scripts, and project artifacts organized so that both team members can understand and reproduce the project.

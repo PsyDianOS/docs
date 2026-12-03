@@ -1,5 +1,7 @@
 # README Specification
 
+> **Note:** this page is the original specification for the code repository's README. Two things have changed since: there is no `Docs/` folder in the code repository any more, and the README's Documentation section links to this book at [psydianos.github.io/docs](https://psydianos.github.io/docs/) instead of to `Docs/...` files. The examples below are kept as they were written.
+
 ## 1. Purpose
 
 The root `README.md` is the primary entry point for the PsyDian repository.

@@ -281,7 +281,7 @@ Diagnostic record (sent whenever a diagnostic is reported, and again on `diag se
 |---|---|
 | `severity` | `info`, `warn`, `error` or `panic` |
 | `subsystem` | `boot`, `kernel`, `memory`, `interrupt`, `input`, `serial`, `shell`, `diagnostic` or `ai` |
-| `code` | Stable error code (see Docs/14-observability.md, section 11) |
+| `code` | Stable error code (see [Observability](observability.md), section 11) |
 | `uptime_ms` | Milliseconds since boot when the record was created |
 | `message` | Human-readable description |
 | `context` | Object of string keys and string values; may be empty |
@@ -556,7 +556,7 @@ The kernel stores the `commands` of the latest valid `ai_response` (at most 3). 
 2. **Registry.** The command must exist (exact, case-sensitive name).
 3. **Arguments.** The argument count must match the command's usage.
 4. **Recursion.** A suggestion may not be `run` itself.
-5. **Risk policy.** Every command has a fixed risk level (Docs/11-security-design.md, section 5.2):
+5. **Risk policy.** Every command has a fixed risk level ([Security design](../engineering/security.md), section 5.2):
 
 | Risk | Commands | Suggested by the AI |
 |---|---|---|

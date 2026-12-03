@@ -211,7 +211,7 @@ Each shell command carries a fixed risk level in the command registry (`kernel/s
 | PRIVILEGED | `shutdown` | Runs | Explicit confirmation |
 | DESTRUCTIVE | `panic-test`, `fault-test` | Explicit confirmation | Blocked |
 
-Before the risk check, an AI suggestion passes the same parser, registry lookup and argument validation as a typed command. A suggestion may never be `run` itself. If the AI answer sets `requiresConfirmation`, even SAFE suggestions ask first. The details are in Docs/08-api-specification.md, section 15.1.
+Before the risk check, an AI suggestion passes the same parser, registry lookup and argument validation as a typed command. A suggestion may never be `run` itself. If the AI answer sets `requiresConfirmation`, even SAFE suggestions ask first. The details are in the [protocol and API reference](../reference/protocol-api.md), section 15.1.
 
 ---
 

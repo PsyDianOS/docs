@@ -1,4 +1,3 @@
-
 # Technical Requirements Document (TRD)
 
 ## 1. Proposed Architecture

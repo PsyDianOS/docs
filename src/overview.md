@@ -1,4 +1,4 @@
-# PsyDian_OS :- Complete Project Documentation
+# PsyDian: project overview
 
 **Track:** Systems / Generative AI  
 **Domain:** Operating Systems / Artificial Intelligence  

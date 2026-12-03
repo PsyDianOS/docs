@@ -1,0 +1,28 @@
+[book]
+title = "PsyDian Documentation"
+description = "Design, architecture and reference documentation for PsyDian, an AI-assisted operating system in Rust."
+authors = ["Anurag Singh", "Aditya Chauhan"]
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+site-url = "/docs/"
+git-repository-url = "https://github.com/PsyDianOS/docs"
+edit-url-template = "https://github.com/PsyDianOS/docs/edit/main/{path}"
+additional-css = ["theme/psydian.css"]
+no-section-label = false
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.search]
+enable = true
+limit-results = 20
+use-boolean-and = true

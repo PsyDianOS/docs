@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/logo.png" alt="PsyDian logo: a capybara looking up" width="160">
+</p>
+
 # PsyDian documentation
 
 PsyDian is an AI-assisted operating system written from scratch in Rust for x86_64. When the kernel hits a failure, such as a page fault, a failed heap allocation or a panic, it records a structured diagnostic. A host-side AI Bridge reads that record over the serial port and asks an AI service to explain what happened and what to try next.

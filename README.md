@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="src/images/logo.png" alt="PsyDian logo: a capybara looking up" width="160">
+</p>
+
 # PsyDian documentation
 
 [![Docs](https://github.com/PsyDianOS/docs/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/PsyDianOS/docs/actions/workflows/docs.yml)

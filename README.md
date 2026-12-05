@@ -6,6 +6,7 @@
 
 [![Docs](https://github.com/PsyDianOS/docs/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/PsyDianOS/docs/actions/workflows/docs.yml)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](#license)
+[![Discord](https://img.shields.io/badge/chat-on%20Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/HesMa5hnA3)
 
 Design, architecture and reference documentation for [PsyDian](https://github.com/PsyDianOS/PsyDian_OS), an AI-assisted operating system written in Rust.
 
@@ -45,7 +46,7 @@ mdbook serve --open
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). In short: one topic per pull request, plain English, and run `mdbook build` before you push. The same [Code of Conduct](https://github.com/PsyDianOS/PsyDian_OS/blob/main/CODE_OF_CONDUCT.md) as the main repository applies.
+See [CONTRIBUTING.md](CONTRIBUTING.md). In short: one topic per pull request, plain English, and run `mdbook build` before you push. The same [Code of Conduct](https://github.com/PsyDianOS/PsyDian_OS/blob/main/CODE_OF_CONDUCT.md) as the main repository applies. Questions about the docs are welcome in our [Discord server](https://discord.gg/HesMa5hnA3).
 
 ## License
 

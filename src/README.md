@@ -40,6 +40,7 @@ New to the project? Read the [project overview](overview.md) first, then the [hi
 - **Source code:** [github.com/PsyDianOS/PsyDian_OS](https://github.com/PsyDianOS/PsyDian_OS)
 - **Website:** [psydianos.github.io/PsyDian_OS](https://psydianos.github.io/PsyDian_OS/)
 - **Discussions:** [github.com/orgs/PsyDianOS/discussions](https://github.com/orgs/PsyDianOS/discussions)
+- **Chat:** the [PsyDian Discord server](https://discord.gg/HesMa5hnA3), for questions, help and project news
 - **Improve these docs:** every page has an edit button (top right) that opens the file on GitHub.
 
 > These documents started as the design specification written before the code. Where the implementation has moved on, the source code and its README are the final word; a pull request that brings a page up to date is very welcome.

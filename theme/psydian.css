@@ -40,3 +40,15 @@ pre.mermaid {
   background: none;
   text-align: center;
 }
+
+/* The capybara logo in front of the book title in the top bar. */
+.menu-title::before {
+  content: "";
+  display: inline-block;
+  width: 1.6em;
+  height: 1.6em;
+  margin-right: 0.45em;
+  vertical-align: -0.42em;
+  border-radius: 50%;
+  background: url("../images/logo.png") center / cover no-repeat;
+}

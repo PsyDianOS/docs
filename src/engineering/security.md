@@ -209,9 +209,11 @@ Each shell command carries a fixed risk level in the command registry (`kernel/s
 | SAFE | `help`, `clear`, `info`, `meminfo`, `uptime`, `echo`, `history`, `logs`, `diag`, `run` | Runs | Runs |
 | SENSITIVE | `ai` | Runs | Explicit confirmation |
 | PRIVILEGED | `shutdown` | Runs | Explicit confirmation |
-| DESTRUCTIVE | `panic-test`, `fault-test` | Explicit confirmation | Blocked |
+| DESTRUCTIVE | `panic-test`, `fault-test` | Explicit confirmation | Listed as `[DANGER: blocked]`, never run |
 
-Before the risk check, an AI suggestion passes the same parser, registry lookup and argument validation as a typed command. A suggestion may never be `run` itself. If the AI answer sets `requiresConfirmation`, even SAFE suggestions ask first. The details are in the [protocol and API reference](../reference/protocol-api.md), section 15.1.
+Before the risk check, an AI suggestion passes the same parser, registry lookup and argument validation as a typed command. A suggestion may never be `run` itself. If the AI answer sets `requiresConfirmation`, even SAFE suggestions ask first.
+
+DESTRUCTIVE suggestions are shown, not hidden. The AI Bridge passes them on (it still drops unknown commands, shell syntax and made-up `fault-test` scenarios), and the kernel lists them with a `[DANGER: blocked]` label and a note that it can crash the kernel. `run` never starts them, so the AI can never trigger a crash. A user who really wants one must type it by hand, at their own risk, and it then asks for its normal confirmation. The details are in the [protocol and API reference](../reference/protocol-api.md), section 15.1.
 
 ---
 

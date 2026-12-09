@@ -563,7 +563,7 @@ The kernel stores the `commands` of the latest valid `ai_response` (at most 3). 
 | Safe | `help`, `clear`, `info`, `meminfo`, `uptime`, `echo`, `history`, `logs`, `diag`, `run` | Runs at once (asks first if `requiresConfirmation` is `true`) |
 | Sensitive | `ai` (sends text to the host) | Asks for y/N confirmation |
 | Privileged | `shutdown` | Asks for y/N confirmation |
-| Destructive | `panic-test`, `fault-test` | Blocked. The user can still type it, and it then asks for confirmation as usual |
+| Destructive | `panic-test`, `fault-test` | Listed as `[DANGER: blocked]` and never run. The user can still type it at their own risk, and it then asks for confirmation as usual |
 
 A command that passes runs through `Shell::execute`, the same path a typed line takes. Only an explicit `y` or `yes` counts as confirmation.
 
@@ -582,7 +582,8 @@ psydian> ai why did the heap fail?
   Suggested commands (nothing runs until you type 'run <number>'):
     1. meminfo                  [safe]
     2. shutdown                 [privileged]
-    3. panic-test               [blocked: it is destructive; type it yourself if you really mean it]
+    3. panic-test               [DANGER: blocked]
+       Can crash the kernel. 'run' will not start it; type it yourself at your own risk.
 psydian> run 1
 [AI] Running suggested command: meminfo
 Physical memory
@@ -593,7 +594,7 @@ psydian> run 2
 Proceed? [y/N] n
 Cancelled.
 psydian> run 3
-[AI] Not running 'panic-test': it is destructive; type it yourself if you really mean it.
+[AI] Not running 'panic-test': it can crash the kernel; 'run' never starts it, so type it yourself at your own risk.
 [ERROR] The suggested command was blocked.
 ```
 

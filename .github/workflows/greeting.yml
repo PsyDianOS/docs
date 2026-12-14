@@ -1,0 +1,24 @@
+name: Greeting
+
+# Runs the organization's greeting bot for this repository: it welcomes people
+# on their first issue and their first pull request. The bot itself lives in
+# PsyDianOS/PsyDian_OS (.github/workflows/greeting-bot.yml and
+# .github/scripts/greeting.js), so every repository gets the same one.
+on:
+  issues:
+    types: [opened]
+  workflow_run:
+    workflows: [Docs] # the `name:` in docs.yml
+    types: [requested]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+jobs:
+  greet:
+    uses: PsyDianOS/PsyDian_OS/.github/workflows/greeting-bot.yml@main
+    with:
+      pr-tips: |
+        Run `mdbook serve` to preview your change, and list any new page in `src/SUMMARY.md`.
